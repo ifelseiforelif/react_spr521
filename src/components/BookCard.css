@@ -1,4 +1,17 @@
-div {
-  border: "1px solid black";
-  font-size: "30px";
+.card {
+  width: 30%;
+  background-color: rgb(135, 188, 184);
+  border-radius: 5px;
+  box-shadow: -11px -15px 51px -1px rgba(206, 196, 219, 0.9);
+  -webkit-box-shadow: -11px -15px 51px -1px rgba(228, 234, 239, 0.9);
+  -moz-box-shadow: -11px -15px 51px -1px rgba(229, 223, 236, 0.9);
+}
+
+.book-price {
+  font-weight: 500;
+}
+
+.book-title {
+  color: rgb(109, 102, 206);
+  font-size: 34px;
 }

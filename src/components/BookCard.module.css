@@ -1,0 +1,20 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  padding: 20px;
+  background-color: rgb(229, 220, 220);
+  border-radius: 5px;
+  box-shadow: -11px -15px 51px -1px rgba(206, 196, 219, 0.9);
+  -webkit-box-shadow: -11px -15px 51px -1px rgba(162, 122, 212, 0.9);
+  -moz-box-shadow: -11px -15px 51px -1px rgba(162, 122, 212, 0.9);
+}
+
+.book-price {
+  font-weight: 500;
+}
+
+.book-title {
+  color: brown;
+  font-size: 24px;
+}

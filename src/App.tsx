@@ -1,30 +1,26 @@
 import "./App.css";
 import { BookCard } from "./components/BookCard";
-import type { BookType } from "./types/BookType";
+import books from "./data/Books";
 
 function App() {
-  const books: BookType[] = [
-    { title: "Autumn", price: 100, pages: 123 },
-    { title: "Summer", price: 340, pages: 89 },
-    { title: "Winter", price: 890, pages: 145 },
-    { title: "Spring", price: 57, pages: 455 },
-    { title: "New bOOK", price: 157, pages: 155 },
-  ];
-
-  const message: string = "Hello From React";
+  const message: string = "Book Store";
   return (
     <>
-      {message}
-      {books.map((book, index) => {
-        return (
-          <BookCard
-            key={index}
-            title={book.title}
-            price={book.price}
-            pages={book.pages}
-          />
-        );
-      })}
+      <p style={{ fontSize: "40px", fontWeight: 700 }}>{message}</p>
+      <div className="books-block">
+        {books.map((book) => {
+          return (
+            <BookCard
+              key={book.id}
+              id={book.id}
+              title={book.title}
+              price={book.price}
+              pages={book.pages}
+              image={book.image}
+            />
+          );
+        })}
+      </div>
     </>
   );
 }

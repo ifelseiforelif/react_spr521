@@ -1,0 +1,60 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Clean Code",
+      "price": 30,
+      "pages": 464,
+      "image": "book1.png"
+    },
+    {
+      "id": 2,
+      "title": "The Pragmatic Programmer",
+      "price": 28,
+      "pages": 352,
+      "image": "book2.png"
+    },
+    {
+      "id": 3,
+      "title": "JavaScript: The Good Parts",
+      "price": 22,
+      "pages": 176,
+      "image": "book3.png"
+    },
+    {
+      "id": 4,
+      "title": "You Don't Know JS Yet",
+      "price": 25,
+      "pages": 320,
+      "image": "book4.js"
+    },
+    {
+      "id": 5,
+      "title": "Eloquent JavaScript",
+      "price": 27,
+      "pages": 472,
+      "image": "book5.png"
+    },
+    {
+      "id": 6,
+      "title": "Design Patterns",
+      "price": 35,
+      "pages": 395,
+      "image": "book1.png"
+    },
+    {
+      "id": 7,
+      "title": "Refactoring",
+      "price": 40,
+      "pages": 448,
+      "image": "book2.png"
+    },
+    {
+      "id": 8,
+      "title": "Introduction to Algorithms",
+      "price": 50,
+      "pages": 1312,
+      "image": "book4.png"
+    }
+  ]
+}
