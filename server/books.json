@@ -26,7 +26,7 @@
       "title": "You Don't Know JS Yet",
       "price": 25,
       "pages": 320,
-      "image": "book4.js"
+      "image": "book4.png"
     },
     {
       "id": 5,
@@ -55,6 +55,41 @@
       "price": 50,
       "pages": 1312,
       "image": "book4.png"
+    },
+    {
+      "title": "test",
+      "price": 100,
+      "pages": 200,
+      "image": "book2.png",
+      "id": 9
+    },
+    {
+      "title": "red",
+      "price": 200,
+      "pages": 300,
+      "image": "book3.png",
+      "id": 10
+    },
+    {
+      "title": "red",
+      "price": 200,
+      "pages": 300,
+      "image": "book3.png",
+      "id": 11
+    },
+    {
+      "title": "blue",
+      "price": 200,
+      "pages": 300,
+      "image": "book3.png",
+      "id": 12
+    },
+    {
+      "title": "white",
+      "price": 500,
+      "pages": 450,
+      "image": "book5.png",
+      "id": 13
     }
   ]
 }

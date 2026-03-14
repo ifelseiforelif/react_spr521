@@ -15,3 +15,6 @@
   color: rgb(109, 102, 206);
   font-size: 34px;
 }
+.card img {
+  height: 70%;
+}
