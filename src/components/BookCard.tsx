@@ -4,6 +4,7 @@ import { AiOutlineDislike, AiOutlineLike } from "react-icons/ai";
 import type { BookType } from "../types/BookType";
 import { useState } from "react";
 import { IoHeartCircle } from "react-icons/io5";
+import { NavLink } from "react-router";
 
 export const BookCard = ({ id, title, price, pages, image }: BookType) => {
   const [counter, setCounter] = useState<number>(0);
@@ -12,9 +13,11 @@ export const BookCard = ({ id, title, price, pages, image }: BookType) => {
       <div>
         {counter} <IoHeartCircle />
       </div>
-      {image ? <img src={`images/${image}`} alt={title} /> : ""}
+      {image ? <img src={`/images/${image}`} alt={title} /> : ""}
       <div className={styles["book-id"]}>Id {id}</div>
-      <div className={styles["book-title"]}>{title}</div>
+      <div className={styles["book-title"]}>
+        <NavLink to={`/book/${id}`}>{title}</NavLink>
+      </div>
 
       <div className={styles["book-pages"]}>Pages:{pages}</div>
       <div className={styles["book-price"]}>{price} UAH </div>

@@ -1,7 +1,8 @@
 .card {
   display: flex;
   flex-direction: column;
-  width: 40%;
+  width: auto;
+  height: auto;
   padding: 20px;
   background-color: rgb(229, 220, 220);
   border-radius: 5px;

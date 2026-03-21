@@ -90,6 +90,13 @@
       "pages": 450,
       "image": "book5.png",
       "id": 13
+    },
+    {
+      "title": "New Book",
+      "price": 234,
+      "pages": 500,
+      "image": "book2.png",
+      "id": 14
     }
   ]
 }

@@ -1,0 +1,9 @@
+.active {
+  color: rgb(95, 8, 132);
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
